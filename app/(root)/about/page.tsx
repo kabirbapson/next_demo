@@ -9,6 +9,7 @@ async function About() {
     <main>
       <div className="font-extrabold">About Us</div>
       {posts.map((post) => {
+        
         return <div key={post.title}>{post.title}</div>;
       })}
     </main>
